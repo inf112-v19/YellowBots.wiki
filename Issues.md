@@ -1,0 +1,1 @@
+Denne siden skal liste alle større underliggende problemer gruppen støtte på, hvordan vi løste dem, og hvordan vi unngår dette i fremtiden

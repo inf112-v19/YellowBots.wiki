@@ -1,4 +1,3 @@
-# Git Branching
 Date: 2019-28-02
 
 ## Hva skjedde

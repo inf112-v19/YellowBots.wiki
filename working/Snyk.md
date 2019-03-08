@@ -1,9 +1,9 @@
 Snyk security tool
 
 ## Hva er snyk?
-Snyk er et online produkt som oppfører seg veldig likt som bygge-serveren. Det integrerer også mot GitHub og analyserer alle commits som kommer inn i master, og alle nye pull-requests. Det analyserer da prosjektet og leter etter kjente sikkerhets problemer.
+Snyk er et online produkt som oppfører seg veldig likt som bygge-serveren. Det integrerer også mot GitHub og analyserer alle commits som kommer inn i master, og alle nye pull-requests. Det analyserer da prosjektets avhengigheter etter kjente problemer.
 
-## How we use it
+## Hvordan bruker vi det
 Per nå analyserer vi bare pom.xml (Maven) etter dependencies med kjente svakheter.
 
 ## Pris på tjenesten

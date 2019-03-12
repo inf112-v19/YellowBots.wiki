@@ -1,4 +1,3 @@
-# Produksjonsprosedyre
 
 Ting som bør være på plass før man merger inn i master, altså etter man har en pull request. Dette skal være brukertester. 
 

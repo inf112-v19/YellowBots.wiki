@@ -13,7 +13,7 @@ Ting som bør være på plass før man merger en branch inn i master, altså ett
   * To personer kan gjerne teste (sjekke at det funker for begge) 
 * Sørge for at branchen er à jour med master.
 * Det bør være tester som dekker koden man legger til.
-* Passerer builden? Dette skal man kunne se fra forsiden av gruppeprosjektet under ´´´status´´´ [yellowbots](https://github.com/inf112-v19/YellowBots)
+* Passerer builden? Dette skal man kunne se fra forsiden av gruppeprosjektet under *status* [yellowbots](https://github.com/inf112-v19/YellowBots)
 * Har du fulgt kodestilen som gruppen på forhånd har blitt enig om? Her vil codacy sannsyligvis komme med flere forbedringspunkter 
 * Sørg for at en eventuell pull request har en beskrivende tittel og beskrivelse, slik at det blir mer oversiktlig å forstå hva som har blitt lagt til. 
 * Husk å oppdatere koden med kommentarer slik at det blir enklere for andre i gruppa å forstå hva du har gjort. 

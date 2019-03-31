@@ -20,4 +20,4 @@ Ting som bør være på plass før man merger en branch inn i master, altså ett
 * Sjekke at .jar-filen produseres korrekt.
 * Korrigere det codacy klager på, i en evt. pull request. 
 
-Ikke alt er nødvendig å følge på listen, men veldig mange av punktene er **viktige** og bør følges. 
+Sjekklisten er **viktig** og bør følges. 
